@@ -11,6 +11,6 @@ My analysis consist of reviewing my assigned territories of Texas and Connecticu
 
 ## In this repository I have uploaded,
 - My jupyter notebook
-- _ Matplotlib visualizations illustrating my analysis
-- 10 minute presentation video
+- 3 Matplotlib visualizations illustrating my analysis
+- 10 minute presentation video link: https://docs.google.com/videos/d/1knsjoTw-uFpRc4hBQaroDhV4UW-c9hQPJcf9qIz72og/play?usp=sharing
 - Presentation Powerpoint
